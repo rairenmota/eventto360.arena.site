@@ -1,0 +1,2 @@
+# Copie e cole ESTE ÚNICO COMANDO no terminal:
+npm run build && cd dist && zip -r ../eventto360.zip * && cd ..
